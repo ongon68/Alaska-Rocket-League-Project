@@ -9,7 +9,7 @@ export const Navbar = () => {
         <div className="w-1/3">
             <img src={logo} alt="Rocket League Alaska Logo" className="h-25 w-auto" />
         </div>
-        <div className="flex justify-center gap-10 items-center h-25 font-semibold text-black w-1/3">
+        <div className="flex justify-center gap-10 items-center h-25 font-semibold text-white w-1/3">
             <NavLink to="/" className="hover:underline hover:font-bold">Home</NavLink>
             <NavLink to="/schedule" className="hover:underline hover:font-bold">Events</NavLink>
         </div>
