@@ -9,32 +9,32 @@ Day 1 – Project Setup & Theme
 Deliverable: App boots with dark theme applied
 
 Day 2 – Layout Components
-- Navbar (desktop-first)
-- Footer
+- Navbar (desktop-first) ✅
+- Footer ✅
 - Page container / max-width layout
-- Reusable Button + Card
-- Route setup (empty pages wired)
+- Reusable Button + Card ✅
+- Route setup (empty pages wired) ✅
 Deliverable: Consistent layout across all routes
 
 Day 3 – Home Page
-- Hero section (tournament name, date)
-- CTA buttons (Register / View Bracket)
-- Feature cards (Schedule, Teams, Bracket)
-- Placeholder imagery / gradients
+- Hero section (tournament name, date) ✅
+- CTA buttons (Register / View Bracket) ✅
+- Feature cards (Schedule, Teams, Bracket) ✅
+- Placeholder imagery / gradients ✅
 Deliverable: Polished homepage matching mockup
 
 Day 4 – Schedule Page
-- Schedule layout by round/day
-- MatchCard component
-- Time + status tags (Upcoming / Live / Completed)
-- Mock data integration
+- Schedule layout by round/day ✅
+- EventCard component ✅
+- Time + status tags (Upcoming / Live / Completed) ✅
+- Mock data integration ✅
 Deliverable: Readable, esports-style schedule page
 
 Day 5 – Bracket Page (Static)
-- Bracket layout (single or double elim)
-- BracketNode component
-- Horizontal scroll support
-- Match score display (mock data)
+- Bracket layout (single or double elim) ✅
+- BracketNode component ✅
+- Horizontal scroll support 
+- Match score display (mock data) ✅
 Deliverable: Functional static bracket view
 
 WEEK 2 – Tournament Content & UX Polish
@@ -48,10 +48,10 @@ Day 6 – Teams Page
 Deliverable: Teams page with reusable components
 
 Day 7 – Rules & Info Pages
-- Rules page
-- About / Staff page
-- Contact / Support page
-- Consistent typography styles
+- Rules page ✅
+- About / Staff page ✅
+- Contact / Support page ✅
+- Consistent typography styles ✅
 Deliverable: All informational pages complete
 
 Day 8 – Dashboard UI (No Auth Yet)
@@ -62,7 +62,7 @@ Day 8 – Dashboard UI (No Auth Yet)
 Deliverable: Dashboard UI ready for auth later
 
 Day 9 – Tournament Registration Flow (UI Only)
-- Registration page
+- Registration page ✅
 - Team selection / creation UI
 - Confirmation screen
 - Error & success states (mocked)
@@ -80,8 +80,8 @@ WEEK 3 – Authentication & User State
 Goal: Make everything real with auth, protected routes, and roles.
 
 Day 11 – Auth Pages
-- Login page
-- Register page
+- Login page ✅
+- Register page ✅
 - Forgot password page
 - Form validation + errors
 Deliverable: Auth pages fully styled
